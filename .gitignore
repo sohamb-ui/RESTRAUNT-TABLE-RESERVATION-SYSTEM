@@ -1,0 +1,28 @@
+# Java / Maven
+backend/restaurant-springboot/target/
+*.class
+*.log
+
+# Angular / Node
+frontend/restaurant-angular/node_modules/
+frontend/restaurant-angular/dist/
+frontend/restaurant-angular/.angular/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Secrets
+.env
+*.local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test/coverage output
+coverage/
+
+# Local generated documentation/artifacts
+docs/screenshots/*~
